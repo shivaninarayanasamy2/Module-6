@@ -15,6 +15,31 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 
+```python
+class Fish:
+    def type(self):
+        print('fish')
+
+class Shark(Fish):
+    def type(self):
+        print('shark')
+
+obj_goldfish = Fish()
+obj_hammerhead = Shark()
+for obj in (obj_goldfish, obj_hammerhead):
+    obj.type()
+```
+
+**Explanation:** The subclass supplies its own implementation of the inherited method.
+
 ## OUTPUT
 
+Expected sample output:
+```text
+fish
+shark
+```
+
 ## RESULT
+
+The program demonstrates the specified Python concept.

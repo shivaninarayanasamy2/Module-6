@@ -27,6 +27,41 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 
 ## 💻 Program
 
+```python
+class Beans:
+    def type(self):
+        print('Vegetable')
+
+    def color(self):
+        print('Green')
+
+class Mango:
+    def type(self):
+        print('Fruit')
+
+    def color(self):
+        print('Yellow')
+
+def func(obj):
+    obj.type()
+    obj.color()
+
+func(Beans())
+func(Mango())
+```
+
+**Explanation:** The same function works with different objects that provide the required methods.
+
 ## Output
 
+Expected sample output:
+```text
+Vegetable
+Green
+Fruit
+Yellow
+```
+
 ## Result
+
+The program demonstrates the specified Python concept.
